@@ -1,0 +1,42 @@
+id,fr
+str-0x171A_0,Illisible
+str-0x1725_0,Nouveau
+str-0x180B_1,Choisissez un fichier à lire.
+str-0x182B_1,Lecture de [string].
+str-0x183F_1,Choisissez où écrire le fichier.
+str-0x1865_1,Écriture dans [string].
+str-0x1879_0,"Écriture terminée.[space8px][space8px][space8px][space8px][space8px][space8px][space8px]
+
+[space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px]"
+str-0x18B9_1,Le fichier sera lu et vous reprendrez là où vous l'aviez écrit.
+str-0x18F5_1,"Ce fichier est vierge : vous partirez du début.[space8px][space8px][space8px][space8px][space8px][space8px]
+
+[space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px]"
+str-0x1928_0,"La mémoire de sauvegarde est trop pleine.
+
+Fichier inutilisable."
+str-0x1928_2,Voici comment utiliser ce fichier si vous le souhaitez.
+str-0x1928_4,"À l'écran titre du CD-ROM, appuyez sur le bouton Select."
+str-0x1928_6,Choisissez ensuite {Delete} : toutes les données enregistrées s'affichent.
+str-0x1928_8,Choisissez celles dont vous n'avez plus besoin et effacez-les avec le bouton I.
+str-0x1928_10,Tengai Makyou enregistre ses données sous les noms {TENGAI1} à {TENGAI4}.
+str-0x1AE0_0,Ce n'est pas le fichier que vous utilisez.
+str-0x1AE0_2,Effacer ce fichier et écrire à sa place ?
+str-0x1B53_0,Ce n'est pas le fichier que vous utilisez.
+str-0x1B53_2,Écrire dans ce fichier ?
+str-0x1BB2_0,Ce n'est pas le fichier que vous utilisez.
+str-0x1BB2_2,La mémoire de sauvegarde est trop pleine pour écrire ici.
+str-0x1BB2_4,Choisissez un autre fichier.
+str-0x1C55_0,Ne vraiment écrire les données nulle part ?
+str-0x1C8B_1,Quel fichier copier ?
+str-0x1CA7_0,Aucune donnée n'est encore écrite ici.
+str-0x1CD3_0,Où copier les données de [string] ?
+str-0x1CF2_0,La mémoire de sauvegarde est trop pleine pour écrire ici.
+str-0x1D3B_0,"Copier dans [string]
+
+les données de [string] ?"
+str-0x1D67_1,Quel fichier effacer ?
+str-0x1D81_0,"Effacer les données de
+
+[string] ?"
+str-0x1DA6_0,"Pour repartir au combat, Ziria a dépensé la moitié de son argent pour soigner ses blessures !"

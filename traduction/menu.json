@@ -1,0 +1,250 @@
+{
+ "str-0x2712": [
+  [
+   "Talk  ",
+   "Parler"
+  ],
+  [
+   "Items ",
+   "Objets"
+  ],
+  [
+   "Equip ",
+   "Armes "
+  ],
+  [
+   "Check ",
+   "Voir  "
+  ],
+  [
+   "Status",
+   "Statut"
+  ]
+ ],
+ "str-0x27B2": [
+  [
+   "<$06>",
+   "<$0A>"
+  ],
+  [
+   "!Use",
+   "!Utiliser"
+  ],
+  [
+   "!Give",
+   "!Donner"
+  ]
+ ],
+ "str-0x2829": [
+  [
+   "!Use",
+   "!Util."
+  ],
+  [
+   "!Give",
+   "!Céder"
+  ],
+  [
+   "!Drop",
+   "!Jeter"
+  ]
+ ],
+ "str-0x2D9C": [
+  [
+   "<$0E>",
+   "<$0F>"
+  ],
+  [
+   "!Descriptions",
+   "!Aide"
+  ],
+  [
+   "!Walk|Type",
+   "!Marche"
+  ],
+  [
+   "!Text|Speed",
+   "!Vitesse|texte"
+  ],
+  [
+   "!Text|Skip",
+   "!Passer|texte"
+  ]
+ ],
+ "str-0x2E14": [
+  [
+   "!Slow",
+   "!Lent"
+  ],
+  [
+   "!Fast",
+   "!Rapide"
+  ]
+ ],
+ "str-0x2E5F": [
+  [
+   "!On",
+   "!Oui"
+  ],
+  [
+   "!Off",
+   "!Non"
+  ]
+ ],
+ "str-0x9CD": [
+  [
+   "<$10>",
+   "<$09>"
+  ],
+  [
+   "!Buy|Wares",
+   "!Acheter"
+  ],
+  [
+   "!Sell|Belongings",
+   "!Vendre"
+  ]
+ ],
+ "str-0xD06": [
+  [
+   "Money",
+   "Argent"
+  ]
+ ],
+ "str-0x1925": [
+  [
+   "Store Money",
+   "Déposer argent"
+  ],
+  [
+   "Withdraw Money",
+   "Retirer argent"
+  ],
+  [
+   "Store Items",
+   "Déposer objets"
+  ],
+  [
+   "Withdraw Items",
+   "Retirer objets"
+  ],
+  [
+   "Store Jutsu",
+   "Déposer jutsu"
+  ],
+  [
+   "Withdraw Jutsu",
+   "Retirer jutsu"
+  ]
+ ],
+ "str-0x1D7A": [
+  [
+   "Savings",
+   "Épargne"
+  ]
+ ],
+ "str-0x131": [
+  [
+   "Attack",
+   "Frappe"
+  ],
+  [
+   "!Item  ",
+   "!Objet "
+  ],
+  [
+   "!Steal",
+   "!Voler"
+  ],
+  [
+   "!Defend!Flee",
+   "!Parer !Fuir"
+  ]
+ ],
+ "str-0x227": [
+  [
+   "Attack",
+   "Frappe"
+  ],
+  [
+   "!Item  ",
+   "!Objet "
+  ],
+  [
+   "!Defend",
+   "!Parer "
+  ]
+ ],
+ "str-0x294": [
+  [
+   "Attack",
+   "Frappe"
+  ],
+  [
+   "!Item  ",
+   "!Objet "
+  ],
+  [
+   "!Cry",
+   "!Pleur"
+  ],
+  [
+   "!Defend",
+   "!Parer "
+  ]
+ ],
+ "str-0xC2C": [
+  [
+   "!Start",
+   "!Jouer"
+  ],
+  [
+   "!Copy",
+   "!Copie"
+  ],
+  [
+   "!Erase",
+   "!Vider"
+  ]
+ ],
+ "str-0xFCE": [
+  [
+   "Backup RAM Data",
+   "Sauvegardes    "
+  ]
+ ],
+ "str-0x116B": [
+  [
+   "Backup RAM Data",
+   "Sauvegardes    "
+  ]
+ ],
+ "str-0x6B": [
+  [
+   "<$0C>",
+   "<$0D>"
+  ],
+  [
+   "!Items",
+   "!Objets"
+  ]
+ ],
+ "str-0x2C65": [
+  [
+   "Virtue",
+   "Vertu"
+  ],
+  [
+   "Attack",
+   "Attaque"
+  ],
+  [
+   "Defense",
+   "Défense"
+  ],
+  [
+   "Speed",
+   "Vitesse"
+  ]
+ ]
+}

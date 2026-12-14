@@ -1,0 +1,81 @@
+id,fr
+boss_0xABD_intro_0,[f7]<$75>Arrête ! Je ne veux pas te combattre !
+boss_0xAC0_intro_0,En garde !
+boss_0xAC0_lose_0,"C'était facile.
+
+Je me battrai avec toi quand tu voudras."
+boss_0xAC0_win_0,"Ouf ! J'abandonne !
+
+Mon maître est Tsukahara Bokuden.
+
+Demande-lui de t'enseigner, à toi aussi."
+boss_0xAC0_win_2,"Je lui parlerai de toi.
+
+Il est difficile à contenter, mais c'est un grand maître. Allez, salut."
+boss_0xAC1_intro_0,"Ah, tu dois être le gamin élevé par l'Ermite aux crapauds. Montre-moi ta force !"
+boss_0xAC1_lose_0,"Entraîne-toi encore !
+
+Réessaie !"
+boss_0xAC1_win_0,"Je m'incline ! Avec une telle force, tu devrais pouvoir t'entraîner à Keno aussi."
+boss_0xAC1_win_2,"Va, jeune homme ! Prends ces sandales de tanuki. Avec elles, tu franchiras la montagne !"
+boss_0xAC1_win_4,Il y a des monstres là-haut. Sois prudent.
+boss_0xAC2_intro_0,"Tu as affronté le kappa ?
+
+Je vois... Tu dois être le disciple de l'Ermite aux crapauds."
+boss_0xAC2_intro_2,Très bien. Croisons le fer.
+boss_0xAC2_lose_0,Il te faut plus d'entraînement. Réessaie.
+boss_0xAC2_win_0,Pas mal ! Tu as gagné le sabre de l'école Kashima Shintô !
+boss_0xAC5_intro_0,"Jamais je ne pardonnerai aux Satake !
+
+Hé, toi ! Tu es avec eux ?!
+
+Alors meurs !"
+boss_0xAC5_win_0,"Argh... Je suis Matsuei, du clan du Feu.
+
+J'ai perdu l'Emblème du Feu et je passais ma rage sur les passants."
+boss_0xAC5_win_2,"Es-tu du clan du Crapaud ?
+
+Alors le sang du clan du Feu coule dans tes veines."
+boss_0xAC5_win_4,On dit que l'emblème permet d'user des jutsu de feu. Il faut que tu le prennes !
+boss_0xAC6_intro_0,Bien fait !
+boss_0xAC9_lose_0,"Bien fait !
+
+Et ne reviens pas ! Bwahahaha !"
+boss_0xAC9_win_0,"J'abandonne ! Pitié ! Tiens, prends ça !"
+boss_0xACF_intro_0,[f7]<$D3>Je suis Tamamohime ! Comment oses-tu contrarier mes plans ?!
+boss_0xACF_intro_2,"Prépare-toi à mourir, morveux ! GROAAAR !"
+boss_0xAD0_intro_0,"[f7]<$D4>Kaï kaïïï !
+
+Je suis le renard à neuf queues, qui vit caché en ce monde !"
+boss_0xAD0_intro_2,Tu as vu ma vraie forme : je ne peux te laisser en vie !
+boss_0xAD0_win_0,[f7]<$D5>Argh... Maudit... Je deviendrai une pierre Sesshôseki et te barrerai la route !
+boss_0xAD5_intro_0,Alors tu l'as vu !
+boss_0xAD5_intro_2,Le temps est venu pour le clan oni de rassembler des armes et de se venger !
+boss_0xAD5_intro_4,Mais la guerre coûte cher. La maison d'Adachigahara est un piège pour trouver des fonds !
+boss_0xAD9_intro_0,"Qui es-tu ?! Ceci est l'église de la secte Daimon ! Notre dieu, Ba'al Daimon, punira ton insolence !"
+boss_0xAD9_win_0,Hiii ! Vous me le paierez !
+boss_0xAE0_intro_0,"Vous semblez être un bretteur.
+
+Je suis Hayashizaki Jinsuke, fondateur de l'iaïdo Musô ! Je souhaite vous affronter !"
+boss_0xAE0_lose_0,"Il vous faut plus d'entraînement.
+
+Revenez quand vous voudrez.
+
+Je vous offrirai volontiers la revanche."
+boss_0xAE0_win_0,"Bravo ! Je vais vous enseigner ma technique, le Brise-lune. Hélas, je crains qu'elle ne suffise pas contre"
+boss_0xAE0_win_2,la magie des rats de Danjô. Il vous faudra un autre moyen de rompre ses sorts...
+boss_0xAE2_lose_0,[f7]<$64>Jamais un crapaud ne battra un rat ! Bwahahaha !
+boss_0xAE2_win_0,[f7]<$63>C-Comment oses-tu... !
+boss_0xAE4_lose_0,"[f7]<$3B>Tu n'es pas assez fort, fils du Crapaud. Reviens quand tu seras prêt."
+boss_0xAE4_win_0,"[f7]<$3A>Parfait, fils du Crapaud -- Non, Ziria !"
+boss_0xAE4_win_2,"[f7]<$3A>Parfait, fils du Crapaud... Non, Ziria !"
+boss_0xAE4_win_4,"Notre sang coule dans les veines du clan du Crapaud. Garde-toi de la lâcheté humaine. Tiens, prends ceci."
+boss_0xAE4_win_6,"Que ce bandeau d'oni te protège.
+
+Adieu, Ziria !"
+boss_0xAEE_intro_0,Qui m'a tiré de mon sommeil ? Je suis là pour garder ce trésor !
+boss_0xAEE_win_0,Le rouleau de glace sert aussi au combat. Il pourrait vous être utile même après Mutsu.
+boss_0xAF7_intro_0,T'as des bonbons de Tsugaru ?! Donne !
+boss_0xAF9_intro_0,C'est parti !
+boss_0xAF9_lose_0,C'est tout ? Tu ne battras jamais la secte Daimon comme ça !
+boss_0xAF9_win_0,"Pas mal ! La secte Daimon est forte. Tiens, je te donne le rouleau d'écran de fumée !"

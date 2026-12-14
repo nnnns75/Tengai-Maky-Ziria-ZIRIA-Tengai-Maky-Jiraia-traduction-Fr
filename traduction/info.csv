@@ -1,0 +1,182 @@
+id,fr
+str-0x74C_0,"[string] [string][color]<$00>
+
+?"
+str-0x75C_0,"[string] [string][color]<$00>
+
+Attaque accrue de [number] si équipé."
+str-0x75C_2,Équipé par Ziria : [number] d'attaque en plus.
+str-0x7CE_0,"[string] [string][color]<$00>
+
+Attaque accrue de [number] si équipé."
+str-0x7CE_2,Équipé par Orochimaru : [number] d'attaque en plus.
+str-0x840_0,"[string] [string][color]<$00>
+
+Attaque accrue de [number] si équipé."
+str-0x840_2,Équipé par Tsunade : [number] d'attaque en plus.
+str-0x8B0_0,"[string] [string][color]<$00>
+
+Défense accrue de [number] si équipé."
+str-0x8E6_0,"[string] [string][color]<$00>
+
+Vitesse accrue de [number] si équipé."
+str-0x91E_0,"[string] [string][color]<$00>
+
+Rend [number] HP à un équipier."
+str-0x954_0,"[string] [string][color]<$00>
+
+Rend tous ses HP à un équipier."
+str-0x985_0,"[string] [string][color]<$00>
+
+Rend [number] HP à toute l'équipe."
+str-0x9BB_0,"[string] [string][color]<$00>
+
+Rend tous ses HP à toute l'équipe."
+str-0x9EC_0,"[string] [string][color]<$00>
+
+Rend [number] TP à un équipier."
+str-0xA22_0,"[string] [string][color]<$00>
+
+Rend tous ses TP à un équipier."
+str-0xA53_0,"[string] [string][color]<$00>
+
+Guérit un équipier du poison ennemi."
+str-0xA8C_0,"[string] [string][color]<$00>
+
+Endort un ennemi."
+str-0xAAE_0,"[string] [string][color]<$00>
+
+Endort tous les ennemis."
+str-0xAD0_0,"[string] [string][color]<$00>
+
+Ramène à un village Kumogiri déjà visité."
+str-0xAFD_0,"[string] [string][color]<$00>
+
+Permet de regagner la surface."
+str-0xB26_0,"[string] [string][color]<$00>
+
+Carte de Tsukuba."
+str-0xB48_0,"[string] [string][color]<$00>
+
+Carte de Banmô."
+str-0xB6A_0,"[string] [string][color]<$00>
+
+Carte de Rikuu."
+str-0xB8C_0,"[string] [string][color]<$00>
+
+Carte de Mutsu."
+str-0xBAE_0,"[string] [string][color]<$00>
+
+Carte de Shinano."
+str-0xBD0_0,"[string] [string][color]<$00>
+
+Carte de Fuji."
+str-0xBF2_0,"[string] [string][color]<$00>
+
+Carte de Sagami."
+str-0xC14_0,"[string] [string][color]<$00>
+
+Carte de Chiba."
+str-0xC36_0,"[string] [string][color]<$00>
+
+Carte de Musashi."
+str-0xC58_0,"[string] [string][color]<$00>
+
+Environ [number] dégâts à un ennemi."
+str-0xC96_0,"[string] [string][color]<$00>
+
+Environ [number] dégâts à tous les ennemis."
+str-0xCD4_0,"[string] [string][color]<$00>
+
+Environ [number] dégâts à tous les ennemis."
+str-0xCD4_2,"De plus, les ennemis ne peuvent plus bouger."
+str-0xD31_0,"[string] [string][color]<$00>
+
+Double l'attaque de l'équipe."
+str-0xD5F_0,"[string] [string][color]<$00>
+
+Double la défense de l'équipe."
+str-0xD8D_0,"[string] [string][color]<$00>
+
+Divise par deux la défense d'un ennemi."
+str-0xDBB_0,"[string] [string][color]<$00>
+
+Divise par deux la défense des ennemis."
+str-0xDE9_0,"[string] [string][color]<$00>
+
+Scelle la magie d'un ennemi."
+str-0xE11_0,"[string] [string][color]<$00>
+
+Scelle la magie de tous les ennemis."
+str-0xE39_0,"[string] [string][color]<$00>
+
+Réduit la précision d'un ennemi."
+str-0xE6B_0,"[string] [string][color]<$00>
+
+Réduit la précision des ennemis."
+str-0xE9D_0,"[string] [string][color]<$00>
+
+Double la vitesse de l'équipe."
+str-0xECD_0,"[string] [string][color]<$00>
+
+Divise par deux la vitesse des ennemis."
+str-0xEFD_0,"[string] [string][color]<$00>
+
+Protège un temps de l'eau empoisonnée."
+str-0xF4A_0,"[string] [string][color]<$00>
+
+Permet de fuir un combat."
+str-0xF7D_0,"[string] [string][color]<$00>
+
+Protège l'équipe des attaques ennemies."
+str-0xFB2_0,"[string] [string][color]<$00>
+
+Protège l'équipe de la magie ennemie."
+str-0xFE7_0,"[string] [string][color]<$00>
+
+Change les MP d'un ennemi en vos TP."
+str-0x102A_0,"[string] [string][color]<$00>
+
+Divise par deux l'attaque d'un ennemi."
+str-0x1058_0,"[string] [string][color]<$00>
+
+Libère un équipier d'un sort ennemi."
+str-0x109B_0,"[string] [string][color]<$00>
+
+Consomme [number] TP."
+str-0x10C7_1,Quelle description voir ?
+str-0x10DF_1,Les objets de qui voir ?
+str-0x10F7_1,Les jutsu de qui voir ?
+str-0x164C_0,(poudre-feu)
+str-0x1653_0,(feu du ciel)
+str-0x165A_0,(flamme divine)
+str-0x1663_0,(éclair)
+str-0x166C_0,(foudre rapide)
+str-0x1675_0,(foudre céleste)
+str-0x167E_0,(sommeil de lune)
+str-0x1685_0,(sommeil d'étoile)
+str-0x168C_0,(pétales qui tombent)
+str-0x1693_0,(feuilles qui tombent)
+str-0x169C_0,(insecte de boue)
+str-0x16A5_0,(trouée des nuages)
+str-0x16AE_0,(sceau d'interdit)
+str-0x16B7_0,(incantation interdite)
+str-0x16C0_0,(mer de nuages)
+str-0x16C9_0,(nuage pâle)
+str-0x16D2_0,(herbe nouvelle)
+str-0x16DB_0,(souffle de vie)
+str-0x16E2_0,(aube)
+str-0x16EB_0,(habit d'ombre)
+str-0x16F4_0,(brise fraîche)
+str-0x16FD_0,(eau pure)
+str-0x1707_0,(mirage)
+str-0x1710_0,(soleil de printemps)
+str-0x171B_0,(dragon de glace)
+str-0x1728_0,(dragon de pluie)
+str-0x1731_0,(dragon de gel)
+str-0x173C_0,(serpent de vent)
+str-0x1745_0,(serpent de feu)
+str-0x174C_0,(serpent de pierre)
+str-0x1755_0,(brise de printemps)
+str-0x175E_0,(mur de fleurs)
+str-0x1767_0,(fonte des neiges)

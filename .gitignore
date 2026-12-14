@@ -1,0 +1,11 @@
+dump/
+build/
+build_en/
+outils/tenmatools/
+*.img
+*.iso
+*.sub
+*.ccd
+*.bin
+*.cue
+__pycache__/

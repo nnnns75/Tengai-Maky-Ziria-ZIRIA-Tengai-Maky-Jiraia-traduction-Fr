@@ -1,0 +1,93 @@
+id,fr
+str-0x34_0,Rien de particulier.
+str-0x53_0,"Impossible d'avoir plus de jutsu.
+
+En abandonner un ?"
+str-0x7B_0,"Impossible d'avoir plus d'objets.
+
+En jeter un ?"
+str-0xA5_0,"[string] utilise :
+
+[string] !"
+str-0xBB_0,Kogama n'est pas là.
+str-0xD0_0,Impossible d'utiliser ça ici.
+str-0xE9_0,Vous obtenez [number] ryô !
+str-0xFF_0,Il n'y a rien.
+str-0x112_1,"Vous obtenez [string].
+
+Qui le prend ?"
+str-0x134_0,Vous obtenez [string].
+str-0x146_1,Soigner qui ?
+str-0x15C_0,Impossible pour le moment.
+str-0x171_0,Pas assez de TP.
+str-0x186_0,Mais il ne se passe rien !
+str-0x1A7_0,[string] récupère [number] HP !
+str-0x1CD_0,[string] récupère [number] TP !
+str-0x1F3_0,[string] n'a plus de HP !
+str-0x214_0,Vraiment jeter [string] ?
+str-0x232_0,"[string] prend :
+
+[string]."
+str-0x244_1,"[string] donne [string].
+
+À qui ?"
+str-0x261_0,[string] ne peut pas porter ça.
+str-0x271_0,[string] garde ses jutsu.
+str-0x289_0,Impossible de s'en défaire : [string].
+str-0x29D_0,[string] n'a plus de poison dans le corps !
+str-0x2BE_0,Le jutsu Kiyomizu agit.
+str-0x2D3_0,Vertu en hausse de [number] points !
+str-0x2F1_0,"[string] monte en grade !
+
+Niveau [number] !"
+str-0x319_0,Attaque en hausse de [number] points !
+str-0x33B_0,Défense en hausse de [number] points !
+str-0x35D_0,Vitesse en hausse de [number] points !
+str-0x381_0,"HP et TP entièrement restaurés !
+
+La secte Daimon n'a qu'à bien se tenir !"
+str-0x3C4_0,"Peu habitués au vin, les héros sont complètement ivres !"
+str-0x404_0,"Tous trois mangent le pudding !
+
+Chacun récupère 100 HP !!"
+str-0x404_3,"...C'est ce qu'ils croyaient, mais le pudding était avarié !"
+str-0x404_5,"Ziria a mal au ventre !
+
+Orochimaru a mal au ventre !"
+str-0x404_7,"Mais Tsunade, elle,
+
+se porte à merveille !"
+str-0x404_9,Elle avait si faim qu'elle a aussi mangé les parts des deux autres !
+str-0x538_0,Le jutsu Kiyomizu se dissipe !
+str-0x557_0,En main
+str-0x560_0,Au corps
+str-0x569_0,Sur la tête
+str-0x574_0,Aux pieds
+str-0x57D_0,Merci infiniment.
+str-0x590_0,Merci beaucoup.
+str-0x5C7_0,Ombre noire
+str-0xBFF_0,"[string] lance :
+
+[string] !"
+str-0xC12_0,[string] est touché de plein fouet !
+str-0xC2E_0,La bille de poudre explose !
+str-0xC46_0,[string] respire la poudre et s'endort aussitôt !
+str-0xC73_0,[string] brandit le sabre maudit Muramasa ! Une lumière éblouissante jaillit de la lame !
+str-0xCB8_0,La lumière enveloppe [string] !
+str-0xCD2_0,[string] brandit la hache Kishin ! Le tonnerre gronde dans les nuées !
+str-0xD13_0,La foudre frappe [string] !
+str-0xD27_0,Les flammes enveloppent [string] !
+str-0xD41_0,[string] lève le grand marteau !
+str-0xD61_0,Un coup terrible frappe [string] !
+str-0xD75_0,Des flammes gigantesques jaillissent avec furie de la bille crapaud !
+str-0xDA7_0,Deux rais de lumière partent de la bille limace et se rejoignent devant l'ennemi !
+str-0xDE1_0,D'innombrables esprits jaillissent de la bille serpent !
+str-0xE12_0,"Un souffle glacé fige [string], qui ne peut plus bouger !"
+str-0xE39_0,La pierre lance une lumière aveuglante et scelle la magie de Genôumaru !
+str-0xE7A_0,[string] tire un coup de fusil !
+str-0xE96_0,La défense de [string] redevient normale !
+str-0xEB6_0,"À force de lancer de grands sorts sans réfléchir, Manto n'a plus de magie !"
+str-0x106D_0,Appel allié
+str-0x1078_0,Feu 1
+str-0x107D_0,Feu 2
+str-0x1082_0,Poison

@@ -1,0 +1,227 @@
+id,fr
+str-0x13F0,Ziria
+str-0x13F9,Orochimaru
+str-0x1402,Tsunade
+str-0x1409,Ombre noire
+str-0x1410,Roi Akurô
+str-0x141B,Hoteimaru
+str-0x1424,Prêtre
+str-0x1429,Kogama
+str-0x1430,Robot Dogû
+str-0x1439,L'équipe de Ziria
+str-0x144C,Attaque
+str-0x1453,Défense
+str-0x145A,Vitesse
+str-0x1463,jutsu
+str-0x1466,magie
+str-0x1512_0,"Que doit faire
+
+[string] ?"
+str-0x1524_0,[string] attaque !
+str-0x152F_0,[string] subit [number] points de dégâts !
+str-0x154A_0,[string] est vaincu !
+str-0x155D_0,[string] apparaît.
+str-0x1569_0,[string] récupère [number] HP !
+str-0x158D_0,[string] résiste au sort [string].
+str-0x15A6_0,[string] emploie le jutsu [string].
+str-0x15BD_0,[string] lance le sort [string].
+str-0x15D6_0,[string] utilise : [string].
+str-0x15E9_0,[string] tente de voler.
+str-0x1603_0,[string] bondit en avant !
+str-0x1618_0,"[string] s'enfuit, terrifié."
+str-0x1638_0,"[string] sort les larmes ! Aïe !
+
+Tsunade fait son cinéma ! Qu'est-ce qui va se passer ?!"
+str-0x1697_0,"[string] décoche une œillade !
+
+Ouh ! Ça me fait des frissons dans tout le dos !"
+str-0x16CF_0,[string] appelle un allié.
+str-0x16E2_0,L'allié de [string] ne vient pas.
+str-0x16F8_0,[string] prend la fuite.
+str-0x1708_0,[string] se lance à la poursuite.
+str-0x171C_0,[string] résiste au jutsu [string].
+str-0x1733_0,Pas assez de TP.
+str-0x1747_0,[string] esquive.
+str-0x1759_0,[string] dort.
+str-0x176B_0,[string] résiste : [string].
+str-0x177E_0,Coups en série !
+str-0x178C_0,Coup critique !
+str-0x179C_0,[string] s'endort !
+str-0x17AE_0,[string] se réveille !
+str-0x17C2_0,[string] rate son vol.
+str-0x17D8_0,Aucun effet sur [string].
+str-0x17EC_0,Mais il ne se passe rien !
+str-0x180C_0,Pas assez de MP.
+str-0x1820_0,"[string], grièvement touché, ne peut plus se battre."
+str-0x184A_0,"Toute l'équipe de Ziria, grièvement touchée, ne peut plus se battre..."
+str-0x184A_2,"Songeant à l'avenir, Ziria prend son courage à deux mains et bat en retraite !"
+str-0x18BC_0,On vole [number] ryô à [string].
+str-0x18D1_0,"Ziria rate son vol !
+
+L'ennemi, furieux, voit son attaque monter !"
+str-0x1917_0,On vole [number] MP à [string].
+str-0x1936_0,Aucun effet.
+str-0x1948_0,[string] obtient [number] ryô.
+str-0x195F_0,[string] se sent mal.
+str-0x1979_0,[string] obtient : [string].
+str-0x198E_0,On vole à [string] : [string].
+str-0x199F_0,[string] crache des flammes.
+str-0x19B1_0,[string] souffle du poison.
+str-0x19C3_0,[string] est empoisonné.
+str-0x19DD_0,[string] : [string] est scellé.
+str-0x19F0_0,La magie autour de [string] se dissipe.
+str-0x1A18_0,[string] : [string] est scellé.
+str-0x1A35_0,[string] peut de nouveau utiliser : [string].
+str-0x1A54_0,[string] ne peut plus bouger.
+str-0x1A6F_0,Une lumière blanche enveloppe [string] !
+str-0x1A8D_0,Une ombre noire cerne [string] !
+str-0x1AB1_0,La magie de [string] reste sans effet.
+str-0x1AC6_0,L'attaque de [string] reste sans effet.
+str-0x1ADB_0,Ziria ne sait pas encore voler.
+str-0x1B04_0,"Ziria vole [string].
+
+Il gagne [number] ryô."
+str-0x1B24_0,La paralysie s'ensuit.
+str-0x1B39_0,[string] perd l'ennemi de vue.
+str-0x1B4F_0,"[string] est étrangement émoustillé.
+
+Attaque doublée !"
+str-0x1B8A_0,[string] est à bout de forces !
+str-0x1BA2_0,"Tsunade veut user du jutsu [string], mais ne sait pas lire les caractères compliqués du rouleau !"
+str-0x1BE5_0,[string] récupère [number] TP !
+str-0x1C08_0,"Le prêtre corrompu crie : « Arrière, ennemi ! »"
+str-0x1C40_0,Le fusil part tout seul !
+str-0x1C64_0,[string] grimpe dans le robot Dogû.
+str-0x1C80_0,"TAILLE DE BOKUDEN !!
+
+Le sabre devient plus tranchant !"
+str-0x1CAF_0,"TAILLE DE MUSASHI !!
+
+Le sabre pourfend l'ennemi encore et encore !"
+str-0x1CE7_0,"TAILLE DE JUBEI !!
+
+Le sabre soulève un tourbillon et renvoie l'attaque ennemie !"
+str-0x1D2B_0,"TAILLE DE SHUSAKU !!
+
+Le sabre s'emplit de force et rougeoie !"
+str-0x1D67_0,Pas assez de HP.
+str-0x1D7B_0,"Sur [string], l'effet du jutsu [string] se dissipe !"
+str-0x1DA8_0,"Sur [string], l'effet du sort [string] se dissipe !"
+str-0x1DCD_0,[string] : [string] est doublé.
+str-0x1DE0_0,[string] : [string] diminue de moitié.
+str-0x1DF5_0,[string] s'endort aussi.
+str-0x1E04_0,[string] reprend ce qu'on lui avait volé !
+str-0x1E28_0,"Sur [string], l'effet de [string] prend fin !"
+str-0x1E51_0,"L'Épée divine s'emplit de force et luit d'un éclat blanc !
+
+Attaque accrue de [number] !"
+str-0x1EA4_0,"L'Épée divine brille d'un blanc plus intense !
+
+Attaque accrue de [number] !"
+str-0x1EF5_0,On vole [number] TP à [string].
+str-0x1F14_0,Mais les trois orbes parent l'attaque de Masakado !
+str-0x1F47_0,Numéro [number]
+str-0x1F4E_0,BG
+str-0x1F54_0,Échec
+str-0x19_0,Goumon lance un sort d'hypnose !
+str-0x38_0,L'hypnose de Goumon est rompue !
+str-0x5F_0,Aucun effet sur [string] !
+str-0x76_0,Goumon absorbe les humeurs de la grotte !
+str-0xA8_0,Goumon abat ses tentacules !
+str-0xDA_0,Aucun effet sur [string] !
+str-0x109_0,Kyûbi répand des poils maudits.
+str-0x12E_0,D'innombrables poils s'enroulent autour de [string] et grouillent comme s'ils vivaient.
+str-0x158_0,[string] se défait des poils maudits !
+str-0x178_0,[string] se défait des poils maudits !
+str-0x198_0,Kyûbi invoque des esprits farceurs !
+str-0x1BD_0,[string] est hanté par des esprits !
+str-0x1D5_0,[string] se défait des esprits !
+str-0x1EF_0,[string] repousse les esprits !
+str-0x207_0,Kyûbi libère une aura démoniaque de ses neuf queues !
+str-0x239_0,[string] repousse l'aura démoniaque !
+str-0x26B_0,Hamelin crache une matière putride !
+str-0x29A_0,Aucun effet sur [string] !
+str-0x2B1_0,Hamelin projette ses piquants pourris !
+str-0x2E0_0,[string] esquive l'attaque !
+str-0x2F8_0,Hamelin dévore la viande qu'il portait !
+str-0x33D_0,Khamen Khamen absorbe les esprits alentour !
+str-0x374_0,Khamen Khamen exhale des vapeurs toxiques !
+str-0x39F_0,[string] repousse les vapeurs toxiques !
+str-0x3C1_0,Aucun effet sur [string] !
+str-0x3D8_0,Khamen Khamen brandit sa lame antique !
+str-0x407_0,Un esprit en forme de momie vous assaille !
+str-0x427_0,[string] évite l'esprit !
+str-0x455_0,Manto lance le sort Umashika !
+str-0x47E_0,Les esprits d'innombrables chevaux et cerfs piétinent [string] dans leur ruée !
+str-0x4BD_0,Aucun effet sur [string] !
+str-0x4EC_0,Dôman boit une eau impie !
+str-0x50B_0,Dôman répand une brume sanglante !
+str-0x536_0,[string] disperse la brume !
+str-0x554_0,Aucun effet sur [string] !
+str-0x56B_0,Dôman chante une berceuse sinistre !
+str-0x596_0,Aucun effet sur [string] !
+str-0x5C5_0,Tarantul projette une toile gluante !
+str-0x5EA_0,[string] se dégage de la toile !
+str-0x604_0,[string] repousse la toile !
+str-0x61C_0,Tarantul agite ses huit pattes d'un air menaçant et jette un sort d'araignée !
+str-0x664_0,[string] se libère du sort d'araignée !
+str-0x692_0,Aucun effet sur [string] !
+str-0x6C1_0,Gouyokku tambourine sur son ventre !
+str-0x6E6_0,Aucun effet sur [string] !
+str-0x715_0,Carmilla lance ses écailles acérées !
+str-0x73E_0,[string] esquive les écailles !
+str-0x758_0,Carmilla souffle un froid capable de geler le feu !
+str-0x783_0,Aucun effet sur [string] !
+str-0x79A_0,D'innombrables serpents rampent de la gueule de Carmilla !
+str-0x7C7_0,Les serpents immobilisent [string] !
+str-0x7F5_0,[string] parvient à se libérer des serpents !
+str-0x829_0,[string] repousse les serpents !
+str-0x85B_0,Mutekiô dresse une barrière !
+str-0x87A_0,La barrière de Mutekiô est levée !
+str-0x8A9_0,Des éclairs jaillissent du doigt de Mutekiô !
+str-0x8DA_0,[string] esquive l'éclair !
+str-0x8F2_0,Mutekiô invoque une tornade !
+str-0x915_0,[string] est ballotté par les vents brûlants !
+str-0x92E_0,[string] s'écarte de la tornade !
+str-0x962_0,Une brume toxique gicle des ventouses du Kraken !
+str-0x999_0,[string] se met à l'écart !
+str-0x9AF_0,Le Kraken étend ses tentacules chargés d'électricité !
+str-0x9EA_0,"Pris dans les tentacules, [string] ne peut plus bouger !"
+str-0xA12_0,[string] parvient à se dégager des tentacules !
+str-0xA48_0,[string] évite les tentacules !
+str-0xA60_0,Le Kraken crache une encre bouillante !
+str-0xA8B_0,[string] se met à l'écart !
+str-0xAB9_0,Béliel disparaît dans une faille dimensionnelle !
+str-0xAE8_0,[string] retrouve Béliel !
+str-0xB0A_0,Béliel lance le sort Satan !
+str-0xB31_0,Béliel lance le sort Ange déchu !
+str-0xB58_0,"Sur [string], l'effet du sort Ange déchu se dissipe !"
+str-0xB84_0,Aucun effet sur [string] !
+str-0xBB3_0,Jashinsai lève la main vers vous et libère une vague de pure malveillance !
+str-0xBF3_0,[string] repousse la malveillance !
+str-0xC0F_0,Aucun effet sur [string] !
+str-0xC26_0,Les yeux de Jashinsai brillent d'une lueur lugubre !
+str-0xC4B_0,Aucun effet sur [string] !
+str-0xC62_0,"Jashinsai amasse au-dessus de sa tête une énergie noire des enfers, puis la libère d'un coup !"
+str-0xCA2_0,[string] évite l'énergie noire !
+str-0xCD2_0,Lucifeller puise l'énergie du monde démoniaque !
+str-0xD05_0,Lucifeller déploie ses ailes !
+str-0xD28_0,Des ténèbres pures suintent de ses ailes et recouvrent les alentours !
+str-0xD71_0,[string] s'arrache aux ténèbres !
+str-0xD93_0,Aucun effet sur [string] !
+str-0xDAA_0,"Du vide sans lumière, Lucifeller appelle des vents glacials !"
+str-0xDE0_0,"Pris dans la tempête de glace, [string] ne peut plus bouger !"
+str-0xE06_0,[string] parvient à s'arracher au tourbillon de glace !
+str-0xE3A_0,[string] s'écarte d'un pas agile !
+str-0xE72_0,La terre tremble sous les rugissements de rage de Masakado !
+str-0xEAA_0,[string] retrouve l'équilibre une fois l'onde de choc dissipée !
+str-0xED4_0,Aucun effet sur [string] !
+str-0xEEB_0,La foudre de Masakado déchire les cieux !
+str-0xF1D_0,Aucun effet sur [string] !
+str-0xF34_0,Les nuées scellantes de Masakado engloutissent ciel et terre !
+str-0xF72_0,Aucun effet sur [string] !
+str-0xF89_0,"Ziria brandit la bille crapaud !
+
+Orochimaru brandit la bille serpent !
+
+Tsunade brandit la bille limace !"

@@ -1,0 +1,162 @@
+id,fr
+str-0x230_0,Ziria s'aperçoit qu'il n'a pas assez d'argent. C'est un peu gênant.
+str-0x271_0,"Cela fera [number] ryô.
+
+Qu'en dites-vous ?"
+str-0x290_0,"[string] ? Je crois que si vous vendez ça, vous le regretterez."
+str-0x290_2,Autre chose à vendre ?
+str-0x2F9_0,[string] ? Combien cela peut-il valoir ? Je ne saurais vraiment le dire.
+str-0x2F9_2,Autre chose à vendre ?
+str-0x364_0,Vous vendez les affaires de qui ?
+str-0x388_0,Que vendez-vous ?
+str-0x3A5_0,Autre chose à vendre ?
+str-0x3CC_0,"[string], c'est ça ?"
+str-0x3DA_0,"[number] ryô, je vous prie.
+
+Vous faut-il autre chose ?"
+str-0x40F_1,"#SETPADANDCENTER(0, 216)
+Messire Ziria,"
+str-0x40F_4,"Tout d'abord, je vous prie d'excuser
+
+la façon dont je vous ai parlé.
+
+Je me suis montré fort grossier."
+str-0x40F_7,"Comprenez toutefois que le Shogun
+
+m'a élevé comme la chair de sa chair.
+
+Il est un père pour moi."
+str-0x40F_10,"Si le Shogun a rejoint de son plein gré
+
+la secte Daimon, elle ne peut être
+
+aussi mauvaise que vous le croyez."
+str-0x40F_13,"Je vous demande un peu de temps.
+
+Je dois éclaircir seul cette affaire."
+str-0x40F_16,"À bientôt.
+
+
+
+[space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px]Orochimaru
+#DISABLEPADANDCENTER()
+#SETWIDTH(-1)"
+str-0x628_1,"#SETPADANDCENTER(0, 216)
+Messire Ziria,"
+str-0x628_4,"Vous avez donc vaincu
+
+Khamen Khamen et Manto.
+
+Digne d'un « héros du Feu »."
+str-0x628_7,"Après une enquête approfondie,
+
+j'ai enfin tiré mes conclusions
+
+sur la secte Daimon."
+str-0x628_10,"Vous aviez raison depuis le début :
+
+elle est bel et bien malfaisante.
+
+J'ai donc décidé d'en aviser le Shogun."
+str-0x628_13,"Soyez sans crainte, Ziria !
+
+Vous pouvez vous en remettre à lui."
+str-0x628_16,"Dès que le Shogun agira,
+
+Masakado et la secte Daimon
+
+seront balayés d'un seul coup."
+str-0x628_19,"Patience. Ce sera bientôt fini.
+
+D'ici là, prenez soin de vous, Ziria !"
+str-0x628_21,"
+
+À bientôt."
+str-0x628_23,"
+
+[space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px][space8px]Orochimaru
+#DISABLEPADANDCENTER()
+#SETWIDTH(-1)"
+str-0x8EE_0,Voici le chef-d'œuvre de Tôbei !
+str-0xD1F_0,"La mise est de 10 ryô !
+
+Jusqu'à 100 ryô ! Vous jouez ?"
+str-0xD6A_0,"Pas le temps de jouer, hein ? Pas grave !
+
+Revenez quand ça vous chante !"
+str-0xDCA_1,Commençons par miser 10 ryô !
+str-0xDEB_1,"Les vrais hommes risquent tout !
+
+Et si vous misiez plus ?"
+str-0xE1D_0,"J'aime votre cran, l'ami !
+
+Mais on ne parie pas la bourse vide !"
+str-0xE73_0,"Les dés sont jetés !
+
+Alors, qu'y a-t-il sous le gobelet ?
+
+Pair ? Ou impair ?"
+str-0xEBF_1,"[space8px]
+
+[space8px][space8px][space8px]Pair
+
+[space8px][space8px][space8px]Impair"
+str-0xED6_0,"Les jeux sont faits !
+
+C'est parti !"
+str-0xF06_0,"La chance vous sourit, héros du Feu !
+
+Encore une partie ?"
+str-0xF49_0,"Quand vient l'hiver, le printemps est-il loin ? Jouons encore une partie !"
+str-0x12D2_0,"Hé, bienvenue à l'entrepôt !
+
+Que puis-je pour vous ?"
+str-0x1319_0,"Service dans tout le pays ! Vous pouvez retirer vos biens dans n'importe quel entrepôt ! Pratique, non ? Salut !"
+str-0x1375_0,"Vous pouvez déposer 1000 ryô à la fois, jusqu'à 65000 en tout. Ça vous dit ?"
+str-0x13B4_0,"Voilà 1000 ryô !
+
+Vous en déposez encore ?"
+str-0x13F9_0,"Vous n'avez pas 1000 ryô sur vous, l'ami !"
+str-0x1437_0,"Ça alors ? Les coffres sont pleins !
+
+Impossible d'en déposer plus ! Désolé !"
+str-0x149F_0,"Vous pouvez retirer 1000 ryô à la fois.
+
+Ça vous dit ?"
+str-0x14D2_0,"Voici vos 1000 ryô.
+
+Vous en retirez encore ?"
+str-0x151B_0,"Oups ! Il n'y a rien à retirer !
+
+Désolé pour la fausse joie !"
+str-0x1575_0,"Une chose à nous confier ?
+
+Nous gardons jusqu'à 32 objets !"
+str-0x15AF_0,"Compris !
+
+Autre chose à déposer ?"
+str-0x15E6_0,"Là, je ne peux pas ! Si vous me laissiez ça, [string], la secte me tomberait dessus !"
+str-0x15E6_2,Autre chose à déposer ?
+str-0x1669_0,"Ça alors ? L'entrepôt est plein !
+
+Nous ne pouvons rien garder de plus. Désolé !"
+str-0x16CD_0,Bien sûr ! Que voulez-vous retirer ?
+str-0x16F7_0,"Voici.
+
+Autre chose à retirer ?"
+str-0x172A_0,Bien sûr ! Que voulez-vous retirer ?
+str-0x172A_2,"Oups ! Il n'y a rien à retirer !
+
+Et si vous déposiez quelque chose ?"
+str-0x1793_0,Quel rouleau devons-nous garder ?
+str-0x17BF_0,"Nous le garderons bien !
+
+D'autres rouleaux à nous confier ?"
+str-0x17F4_0,Orochimaru ne veut pas que nous gardions son rouleau !
+str-0x17F4_2,"Quand c'est non, c'est non !
+
+D'autres rouleaux à garder ?"
+str-0x1884_0,Quel rouleau voulez-vous retirer ?
+str-0x18AE_0,"Voyons, monsieur Ziria !
+
+Il n'y a rien à retirer !"
